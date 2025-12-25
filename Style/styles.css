@@ -304,22 +304,17 @@ span {
 }
 
 .about-content h2 {
-    font-size: 2.2rem;
+    font-size: 5.2rem;
     margin-bottom: 10px;
 }
 
 .about-content h3 {
-    font-size: 1.6rem;
+    font-size: 3.6rem;
     margin-bottom: 12px;
 }
 
 .about-content p {
     font-size: 16px;
-    margin-bottom: 12px;
-}
-
-.about-content img {
-    width: 120px;
     margin-bottom: 12px;
 }
 
@@ -627,11 +622,11 @@ span {
     }
 
     .about-content h2 {
-        font-size: 2rem;
+        font-size: 5rem;
     }
 
     .about-content h3 {
-        font-size: 1.5rem;
+        font-size: 3.5rem;
     }
 
     .about-content p {
@@ -657,7 +652,7 @@ span {
         }
     
         .about-content h2 {
-            font-size: 1.8rem;
+            font-size: 5.8rem;
         }
     
         .about-content h3 {
